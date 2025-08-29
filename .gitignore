@@ -1,0 +1,28 @@
+# Node modules
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS arquivos
+.DS_Store
+Thumbs.db
+
+# Banco de dados SQLite
+chat.db
+
+# Build ou dist (se você gerar algum)
+dist/
+build/
+
+# IDE/editor
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Arquivos de ambiente (se tiver)
+.env

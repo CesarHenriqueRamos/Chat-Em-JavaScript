@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Chat em Tempo Real</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="chat-app">
+    <header class="chat-header">
+      <div class="title">Chat em Tempo Real</div>
+      <button id="btnLogout" class="logout-btn">Sair</button>
+    </header>
+
+    <main class="chat-main" id="messages" aria-live="polite">
+      <!-- mensagens aparecem aqui -->
+    </main>
+
+    <footer class="chat-footer">
+      <div class="controls">
+        <input id="inputMessage" type="text" placeholder="Escreva uma mensagem..." autocomplete="off" />
+        <button id="btnSend" aria-label="Enviar">Enviar</button>
+      </div>
+      <div class="meta">
+        <span id="typing" class="typing" aria-hidden="true"></span>
+      </div>
+    </footer>
+  </div>
+
+  <template id="tplMessage">
+    <div class="message">
+      <div class="meta">
+        <span class="name"></span>
+        <span class="time"></span>
+      </div>
+      <div class="bubble"></div>
+    </div>
+  </template>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="script.js"></script>
+  <script>
+    const btnLogout = document.getElementById("btnLogout");
+    btnLogout.addEventListener("click", () => {
+      localStorage.removeItem("token");
+      localStorage.removeItem("username");
+      localStorage.removeItem("userId");
+      window.location.href = "login.html";
+    });
+  </script>
+</body>
+</html>

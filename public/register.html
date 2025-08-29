@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Registrar - Chat</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="auth-container">
+  <form id="registerForm" class="auth-form">
+    <h2>Registrar</h2>
+
+    <label for="username">Usuário</label>
+    <input type="text" id="username" placeholder="Escolha um usuário" required>
+
+    <label for="password">Senha</label>
+    <input type="password" id="password" placeholder="Escolha uma senha" required>
+
+    <button type="submit">Cadastrar</button>
+    <p class="switch">Já tem conta? <a href="login.html">Entre aqui</a></p>
+
+    <p class="error-msg" id="errorMsg"></p>
+    <p class="success-msg" id="successMsg"></p> <!-- mensagem de sucesso -->
+  </form>
+</div>
+
+<script src="auth.js"></script>
+</body>
+</html>
